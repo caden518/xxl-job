@@ -9,7 +9,7 @@
 <body class="hold-transition login-page">
 	<div class="login-box">
 		<div class="login-logo">
-			<a><b>XXL</b>JOB</a>
+			<a><img src="${request.contextPath}/static/logo.svg" alt="QIMA JOB" style="max-width: 280px; height: auto;"></a>
 		</div>
 		<form id="loginForm" method="post" >
 			<div class="login-box-body">

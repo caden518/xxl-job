@@ -1,4 +1,4 @@
-FROM openjdk:8-jre-slim
+FROM eclipse-temurin:11.0.21_9-jre
 MAINTAINER qima
 
 ENV PARAMS=""
